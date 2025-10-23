@@ -1,0 +1,42 @@
+body {
+margin: 10;
+padding: 10;
+background-color: #b9d3fa;
+}
+
+.box1 {
+height: 400px;
+width: 400px;
+background-color: rgb(124, 156, 224);
+border-radius: 0%;
+display: flex;
+flex-direction:column;
+align-items: center;
+}
+
+.parent {
+background-color: white;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-self: center;
+padding-top: 10px;
+}
+
+.plus {
+background-color: rgb(50, 78, 114);
+width: 50px;
+border-radius: 50%;
+color: aliceblue;
+font-size: 20px;
+justify-items: center;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+.foot {
+display: flex;
+flex-direction: row;
+gap: 100px;
+}
